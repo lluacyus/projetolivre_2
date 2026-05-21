@@ -1,0 +1,547 @@
+/* ===== Reset e tokens ===== */
+/* Reset básico para garantir consistência em todos os navegadores e definição de variáveis CSS */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+:root {
+  /* Variáveis CSS para cores, tamanhos e outros valores reutilizáveis */
+  --primary: #5b2a2a;
+  --primary-dark: #321611;
+  --light: #f7ede8;
+  --text: #2c1d18;
+  --muted: #69544a;
+  --bg: #fff6f0;
+  --surface: #f3e7e2;
+  --border: rgba(91, 42, 42, 0.16);
+  --radius: 14px;
+  --focus: #9a5232;
+  --shadow: 0 10px 24px rgba(0,0,0,.12);
+  --container: 1100px;
+}
+
+html {
+  /* Comportamento de rolagem suave para links âncora */
+  scroll-behavior: smooth;
+}
+
+body {
+  /* Estilos básicos do corpo da página */
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: var(--text);
+  background-color: #f6ebe5;
+  background-image: linear-gradient(180deg, rgba(246, 235, 228, 0.96), rgba(248, 239, 232, 0.98)), url('imagens/teste.1.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  line-height: 1.75;
+  font-size: 16px;
+}
+
+/* ===== Acessibilidade ===== */
+/* Estilos para melhorar a acessibilidade, como links de pulo e foco visível */
+.skip-link {
+  /* Link invisível inicialmente, aparece ao focar (para leitores de tela) */
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--focus);
+  color: #fff;
+  padding: .75rem 1rem;
+  z-index: 1000;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  /* Torna o link visível quando focado */
+  left: 1rem;
+  top: 1rem;
+}
+
+:focus-visible {
+  /* Destaque de foco para elementos interativos */
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ===== Layout ===== */
+/* Estilos para o layout geral, como containers */
+.container {
+  /* Container centralizado com largura máxima */
+  /* Edite --container no :root para mudar a largura máxima */
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.category-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-bottom: 1.75rem;
+}
+
+.category-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: .65rem 1rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.88);
+  color: var(--primary-dark);
+  font-weight: 600;
+  box-shadow: 0 8px 18px rgba(69, 28, 34, .08);
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.wine-groups {
+  display: contents;
+}
+
+.wine-group {
+  display: contents;
+}
+
+.category-title {
+  font-size: 1.35rem;
+  margin: 0;
+  color: var(--primary-dark);
+  letter-spacing: 0.02em;
+}
+
+.menu-category {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.card-category {
+  font-size: .95rem;
+  color: var(--muted);
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+}
+
+/* ===== Header ===== */
+/* Estilos para o cabeçalho do site */
+.site-header {
+  /* Fundo e posição do header */
+  background: rgba(35, 20, 20, 0.92);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
+}
+
+.header-inner {
+  /* Layout flexível para logotipo e navegação */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.logo {
+  /* Estilo do logotipo */
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+.logo-emoji {
+  /* Emoji no logotipo */
+  font-size: 1.75rem;
+}
+
+.nav-list {
+  /* Lista de navegação */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-list a {
+  /* Links da navegação */
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-list a:hover, .nav-list a:focus {
+  /* Efeitos de hover e foco nos links */
+  text-decoration: underline;
+}
+
+/* ===== Hero ===== */
+/* Estilos para a seção hero (apresentação inicial) */
+.hero {
+  /* Fundo gradiente e alinhamento */
+  background: linear-gradient(135deg, rgba(91, 42, 42, 0.95), rgba(58, 27, 29, 0.85));
+  color: #fff;
+  padding: 6rem 0 5rem;
+  text-align: center;
+  min-height: 65vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero .container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.hero h1 {
+  /* Título principal */
+  font-size: clamp(2.75rem, 6vw, 4rem);
+  margin: 0 0 1rem;
+  line-height: 1.02;
+  letter-spacing: 0.01em;
+}
+
+.hero-tagline {
+  /* Slogan abaixo do título */
+  font-size: 1.25rem;
+  margin: 0 0 2rem;
+  opacity: .96;
+  max-width: 720px;
+  margin-inline: auto;
+  line-height: 1.7;
+  letter-spacing: 0.01em;
+}
+
+/* ===== Botões ===== */
+/* Estilos para botões em geral */
+.btn {
+  /* Estilo base dos botões */
+  display: inline-block;
+  padding: .75rem 1.5rem;
+  border-radius: var(--radius);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  border: 0;
+  font-size: 1rem;
+  transition: transform .15s, box-shadow .15s;
+}
+
+.btn-primary {
+  /* Botão primário (ex: "Ver cardápio") */
+  background: #f3e3db;
+  color: var(--primary-dark);
+}
+
+.btn-primary:hover {
+  /* Efeito de hover no botão primário */
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.btn-add {
+  /* Botão "Adicionar" nos cards */
+  background: var(--primary-dark);
+  color: #fff;
+  padding: .6rem 1.2rem;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 0;
+}
+
+.btn-add:hover {
+  /* Efeito de hover no botão adicionar */
+  background: #4a1f1f;
+}
+
+/* ===== Sections ===== */
+/* Estilos para seções gerais (sobre, cardápio, contato) */
+.section {
+  /* Padding padrão das seções */
+  padding: 3rem 0;
+}
+
+.section-alt {
+  /* Fundo alternativo para seções (ex: cardápio) */
+  background: rgba(247, 237, 231, 0.95);
+  position: relative;
+}
+
+.section h2 {
+  /* Títulos das seções */
+  font-size: 2rem;
+  margin: 0 0 1rem;
+  color: var(--primary-dark);
+  letter-spacing: 0.02em;
+}
+
+.section-intro {
+  /* Texto introdutório das seções */
+  color: var(--muted);
+  margin-bottom: 2rem;
+  max-width: 680px;
+  line-height: 1.8;
+}
+
+/* ===== Cards ===== */
+/* Estilos para os cards do cardápio */
+.menu-category {
+  margin-bottom: 2.5rem;
+}
+
+.category-title {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  color: var(--primary-dark);
+  letter-spacing: 0.02em;
+}
+
+.cards-grid {
+  /* Grid responsivo para os cards */
+  display: grid;
+  gap: 1.6rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-auto-rows: 1fr;
+  align-items: stretch;
+}
+
+.cards-grid > .card {
+  height: 100%;
+}
+
+.card {
+  /* Estilo base dos cards */
+  background: rgba(255, 255, 255, 0.98);
+  border: 1px solid rgba(91, 42, 42, 0.12);
+  border-radius: 24px;
+  padding: 1.5rem;
+  box-shadow: 0 18px 42px rgba(69, 28, 34, .12);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transition: transform .22s ease, box-shadow .22s ease;
+  overflow: hidden;
+  justify-content: space-between;
+  min-height: 420px;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 56px rgba(69, 28, 34, .18);
+}
+
+.card h3 {
+  /* Título do card (nome do prato) */
+  margin: 0;
+  color: var(--primary-dark);
+  font-size: 1.3rem;
+  letter-spacing: 0.02em;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 18px;
+  object-fit: cover;
+  aspect-ratio: 4 / 3;
+  display: block;
+  transition: transform .3s ease, filter .3s ease;
+}
+
+.card:hover img {
+  transform: scale(1.02);
+  filter: saturate(1.05) brightness(0.98);
+}
+
+.card p {
+  /* Descrição do card */
+  margin: 0;
+  color: var(--muted);
+  flex: 1;
+  line-height: 1.75;
+}
+
+.price {
+  /* Preço do item */
+  font-weight: 700;
+  color: var(--primary-dark) !important;
+  font-size: 1.15rem;
+}
+
+.btn-add {
+  /* Botão "Adicionar" nos cards */
+  background: var(--primary-dark);
+  color: #fff;
+  padding: .85rem 1rem;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+  border: 0;
+  width: 100%;
+  justify-content: center;
+}
+
+.btn-add:hover {
+  /* Efeito de hover no botão adicionar */
+  background: #492121;
+}
+
+.card p {
+  /* Descrição do card */
+  margin: 0;
+  color: var(--muted);
+  flex: 1;
+  line-height: 1.65;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 1rem;
+  object-fit: cover;
+  aspect-ratio: 4 / 3;
+  display: block;
+}
+
+.price {
+  /* Preço do item */
+  font-weight: 700;
+  color: var(--primary-dark) !important;
+  font-size: 1.15rem;
+}
+
+.card-emoji {
+  /* Emoji no topo do card */
+  font-size: 2rem;
+  line-height: 1;
+  align-self: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== Pedido ===== */
+/* Estilos para a caixa de status do pedido */
+.pedido-box {
+  /* Caixa que mostra o número de itens no pedido */
+  margin-top: 2rem;
+  padding: 1rem 1.25rem;
+  background: var(--bg);
+  border: 2px solid var(--primary);
+  border-radius: var(--radius);
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+/* ===== Form ===== */
+/* Estilos para o formulário de contato */
+.form {
+  /* Largura máxima do formulário */
+  max-width: 520px;
+}
+
+.form-row {
+  /* Linha do formulário (label + input) */
+  margin-bottom: 1rem;
+}
+
+.form-row label {
+  /* Rótulo dos campos */
+  display: block;
+  margin-bottom: .35rem;
+  font-weight: 600;
+}
+
+.form-row input, .form-row textarea {
+  /* Estilo dos inputs e textarea */
+  width: 100%;
+  padding: .65rem .75rem;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  font: inherit;
+  font-size: 1rem;
+}
+
+.form-row input:focus, .form-row textarea:focus {
+  /* Destaque ao focar nos campos */
+  border-color: var(--primary);
+  outline: 3px solid var(--focus);
+  outline-offset: 1px;
+}
+
+.form-feedback {
+  /* Mensagem de feedback do formulário */
+  margin-top: .75rem;
+  font-weight: 600;
+  min-height: 1.5rem;
+}
+
+.form-feedback.success {
+  /* Feedback de sucesso */
+  color: #2e7d32;
+}
+
+.form-feedback.error {
+  /* Feedback de erro */
+  color: #c62828;
+}
+
+/* ===== Footer ===== */
+/* Estilos para o rodapé */
+.site-footer {
+  /* Fundo escuro e alinhamento */
+  background: #231414;
+  color: #f0e7e1;
+  padding: 2rem 0;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+/* ===== Responsive ===== */
+/* Estilos para dispositivos móveis */
+@media (max-width: 600px) {
+  .nav-list {
+    /* Reduz gap na navegação em telas pequenas */
+    gap: 1rem;
+  }
+
+  .hero {
+    /* Reduz padding do hero em telas pequenas */
+    padding: 2.5rem 0;
+  }
+}
+
+/* ===== Movimento reduzido ===== */
+/* Respeita preferência do usuário por movimento reduzido */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    /* Desabilita animações e transições */
+    animation: none !important;
+    transition: none !important;
+  }
+
+  html {
+    /* Desabilita scroll suave */
+    scroll-behavior: auto;
+  }
+}

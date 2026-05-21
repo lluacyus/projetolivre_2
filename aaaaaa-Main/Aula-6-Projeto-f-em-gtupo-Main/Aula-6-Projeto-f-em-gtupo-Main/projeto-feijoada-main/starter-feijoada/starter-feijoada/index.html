@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<!-- Declaração do tipo de documento HTML5 -->
+<html lang="pt-BR">
+<!-- Início do documento HTML com idioma português brasileiro -->
+
+<head>
+  <!-- Seção head: contém metadados da página -->
+  <meta charset="UTF-8" />
+  <!-- Define a codificação de caracteres como UTF-8 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Configura a viewport para dispositivos móveis -->
+  <meta name="description" content="Pᥲᥣᥲzz᥆ Dᥱᥣ Vιᥒ᥆ — A clássica vinícola brasileira do jeito que você ama. Site acessível com HTML semântico, CSS e JavaScript." />
+  <!-- Descrição da página para motores de busca -->
+  <title>Casa da Feijoada | A tradicional feijoada brasileira como você gosta</title>
+  <!-- Título da página exibido na aba do navegador -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- Link para o arquivo CSS externo -->
+</head>
+
+<body>
+  <!-- Corpo da página: contém todo o conteúdo visível -->
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <!-- Link de acessibilidade para pular diretamente ao conteúdo principal -->
+
+  <header class="site-header" role="banner">
+    <!-- Cabeçalho do site: logotipo e navegação -->
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="𝓟𝓪𝓵𝓪𝔃𝔃𝓸 𝓓𝓮𝓵 𝓥𝓲𝓷𝓸 - Página inicial">
+        <!-- Logotipo do site com emoji e texto -->
+        <span class="logo-emoji" aria-hidden="true">🍷🎷</span>
+        <span>𝓟𝓪𝓵𝓪𝔃𝔃𝓸 𝓓𝓮𝓵 𝓥𝓲𝓷𝓸</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <!-- Navegação principal com links para seções -->
+        <ul class="nav-list">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- Conteúdo principal da página -->
+
+    <section class="hero" aria-labelledby="hero-titulo">
+      <!-- Seção hero: apresentação inicial do site -->
+      <div class="container">
+        <h1 id="hero-titulo">𝓟𝓪𝓵𝓪𝔃𝔃𝓸 𝓓𝓮𝓵 𝓥𝓲𝓷𝓸</h1>
+        <!-- Título principal -->
+        <p class="hero-tagline">A clássica vinícola brasileira do jeito que você ama.</p>
+        <!-- Slogan ou tagline -->
+        <a href="#cardapio" class="btn btn-primary">Ver cardápio</a>
+        <!-- Botão para ver o cardápio -->
+      </div>
+    </section>
+
+    <section id="sobre" aria-labelledby="sobre-titulo" class="section">
+      <!-- Seção sobre: informações sobre o restaurante -->
+      <div class="container">
+        <h2 id="sobre-titulo">Sobre nós</h2>
+        <!-- Título da seção sobre -->
+        <p>Nosso bar oferece um espaço aconchegante, repleto de iguarias e respeito. Ideal para um momento relaxante e de novas experiencias.</p>
+        <!-- Descrição do restaurante -->
+      </div>
+    </section>
+
+    <section id="cardapio" aria-labelledby="cardapio-titulo" class="section section-alt">
+      <!-- Seção cardápio: lista de pratos e bebidas -->
+      <div class="container">
+        <h2 id="cardapio-titulo">Nosso cardápio</h2>
+        <!-- Título da seção cardápio -->
+        <p class="section-intro">Escolha seus favoritos por categoria e descubra vinhos com estilo e sabor.</p>
+        <!-- Introdução ao cardápio -->
+
+        <div class="category-chips" aria-label="Categorias do cardápio">
+          <span class="category-chip">Espumantes</span>
+          <span class="category-chip">Vinho branco</span>
+          <span class="category-chip">Vinho rosé</span>
+          <span class="category-chip">Vinho tinto</span>
+          <span class="category-chip">Especiais</span>
+        </div>
+
+        <div class="categories-grid">
+          <div class="menu-category">
+            <p class="category-title">Espumantes</p>
+            <div class="cards-grid" role="list">
+              <article class="card">
+                <div class="card-emoji" aria-hidden="true">🍾</div>
+                <p class="card-category">Espumantes</p>
+                <h3>Champagne Brut</h3>
+                <img src="imagens/img9.jpg" alt="Taça de champagne brut">
+                <p>Espumante elegante, seco, com notas finas de levedura e final refrescante.</p>
+                <p>Preço da garrafa</p>
+                <p class="price">R$ <span>360,00</span></p>
+                <button type="button" class="btn-add" aria-label="Adicionar Champagne Brut ao pedido">Adicionar</button>
+              </article>
+            </div>
+          </div>
+
+          <div class="menu-category">
+            <p class="category-title">Vinhos Rosé</p>
+            <div class="cards-grid" role="list">
+              <article class="card">
+                <div class="card-emoji" aria-hidden="true">🌸</div>
+                <p class="card-category">Vinho Rosé</p>
+                <h3>Provence Rosé</h3>
+                <img src="imagens/img12.jpeg" alt="Taça de vinho rosé">
+                <p>Rosé floral e suave, perfeito para tardes quentes e momentos descontraídos.</p>
+                <p>Preço da garrafa</p>
+                <p class="price">R$ <span>170,00</span></p>
+                <button type="button" class="btn-add" aria-label="Adicionar Provence Rosé ao pedido">Adicionar</button>
+              </article>
+            </div>
+          </div>
+
+          <div class="menu-category">
+            <p class="category-title">Vinhos especiais</p>
+            <div class="cards-grid" role="list">
+              <article class="card">
+                <div class="card-emoji" aria-hidden="true">🧡</div>
+                <p class="card-category">Vinhos especiais</p>
+                <h3>Orange Wine</h3>
+                <img src="imagens/img13.jpeg" alt="Taça de vinho laranja">
+                <p>Vinho aromático com maceração de cascas, fresco e marcante.</p>
+                <p>Preço da Garrafa</p>
+                <p class="price">R$ <span>340,00</span></p>
+                <button type="button" class="btn-add" aria-label="Adicionar Orange Wine ao pedido">Adicionar</button>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="wine-groups">
+          <div class="wine-group">
+            <p class="category-title">Vinhos brancos</p>
+            <div class="cards-grid" role="list">
+              <article class="card">
+                <div class="card-emoji" aria-hidden="true">🍷</div>
+                <p class="card-category">Vinho branco</p>
+                <h3>Sauvingnon Blanc</h3>
+                <img src="imagens/img17.jpeg" alt="Taça de vinho branco">
+                <p>Branco cítrico e fresco, leve no paladar e ideal para acompanhar pratos suaves.</p>
+                <p>Preço da garrafa</p>
+                <p class="price">R$ <span>140,00</span></p>
+                <button type="button" class="btn-add" aria-label="Adicionar Sauvingnon Blanc ao pedido">Adicionar</button>
+              </article>
+
+              <article class="card">
+                <div class="card-emoji" aria-hidden="true">🍾</div>
+                <p class="card-category">Vinho branco</p>
+                <h3>Chablis</h3>
+                <img src="../starter-feijoada/imagens/img15 (2).jpeg" alt="Taça de chablis">
+                <p>Branco francês seco, mineral e elegante, com notas cítricas e ótimo frescor.</p>
+                <p>Preço da garrafa</p>
+                <p class="price">R$ <span>380,00</span></p>
+                <button type="button" class="btn-add" aria-label="Adicionar Chablis ao pedido">Adicionar</button>
+              </article>
+
+              <article class="card">
+                <div class="card-emoji" aria-hidden="true">🍾</div>
+                <p class="card-category">Vinho branco</p>
+                <h3>JP Branco</h3>
+                <img src="../starter-feijoada/imagens/img2.jpeg" alt="Taça de vinho branco">
+                <p>Leve e refrescante, com aromas frutados e final suave.</p>
+                <p>Preço da garrafa</p>
+                <p class="price">R$ <span>130,00</span></p>
+                <button type="button" class="btn-add" aria-label="Adicionar JP Branco ao pedido">Adicionar</button>
+              </article>
+
+              <article class="card">
+                <div class="card-emoji" aria-hidden="true">🍾</div>
+                <p class="card-category">Vinho branco</p>
+                <h3>Trivento Chardonnay</h3>
+                <img src="imagens/img11.jpeg" alt="Taça de vinhos chardonnay">
+                <p>Branco, macio e elegante, com notas de frutas tropicais e leve toque amanteigado.</p>
+                <p>Preço da garrafa</p>
+                <p class="price">R$ <span>160,00</span></p>
+                <button type="button" class="btn-add" aria-label="Adicionar Trivento Chardonnay ao pedido">Adicionar</button>
+              </article>
+            </div>
+          </div>
+
+          <div class="wine-group">
+            <p class="category-title">Vinhos tintos secos</p>
+            <div class="cards-grid" role="list">
+              <article class="card">
+                <div class="card-emoji" aria-hidden="true">🍷</div>
+                <p class="card-category">Vinho tinto seco</p>
+                <h3>Barolo</h3>
+                <img src="../starter-feijoada/imagens/img7.jpg" alt="Garrafa de barolo e taça de vinho tinto">
+                <p>Tinto intenso e sofisticado, com notas de frutas escuras e especiarias.</p>
+                <p>Preço da garrafa</p>
+                <p class="price">R$ <span>500,00</span></p>
+                <button type="button" class="btn-add" aria-label="Adicionar Barolo ao pedido">Adicionar</button>
+              </article>
+
+              <article class="card">
+                <div class="card-emoji" aria-hidden="true">🍇</div>
+                <p class="card-category">Vinho tinto seco</p>
+                <h3>Carbenet Sauvingnon</h3>
+                <img src="../starter-feijoada/imagens/img3.jpeg" alt="Garrafa de cabernet sauvignon">
+                <p>Encorpado, com taninos firmes e boa estrutura para harmonizar com carnes.</p>
+                <p>Preço da garrafa</p>
+                <p class="price">R$ <span>160,00</span></p>
+                <button type="button" class="btn-add" aria-label="Adicionar Carbenet Sauvingnon ao pedido">Adicionar</button>
+              </article>
+
+              <article class="card">
+                <div class="card-emoji" aria-hidden="true">🍷</div>
+                <p class="card-category">Vinho tinto seco</p>
+                <h3>Carménère</h3>
+                <img src="../starter-feijoada/imagens/img4.jpeg" alt="Garrafa de carmenere e taça de vinho tinto">
+                <p>Encorpado, com notas de frutas vermelhas e um toque de ervas.</p>
+                <p>Preço da garrafa</p>
+                <p class="price">R$ <span>170,00</span></p>
+                <button type="button" class="btn-add" aria-label="Adicionar Carménère ao pedido">Adicionar</button>
+              </article>
+
+              <article class="card">
+                <div class="card-emoji" aria-hidden="true">🍷</div>
+                <p class="card-category">Vinho tinto seco</p>
+                <h3>Pinot Noir</h3>
+                <img src="imagens/img10.jpeg" alt="Taça de pinot noir">
+                <p>Vinho leve e elegante, com notas suaves de frutas vermelhas.</p>
+                <p>Preço da garrafa</p>
+                <p class="price">R$ <span>270,00</span></p>
+                <button type="button" class="btn-add" aria-label="Adicionar Pinot Noir ao pedido">Adicionar</button>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="pedido-box" role="status" aria-live="polite" aria-atomic="true">
+          <!-- Caixa de status do pedido -->
+          <strong>Pedido:</strong> <span id="contador-pedido">0</span> item(ns)
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" aria-labelledby="contato-titulo" class="section">
+      <!-- Seção contato: formulário para entrar em contato -->
+      <div class="container">
+        <h2 id="contato-titulo">Fale conosco</h2>
+        <!-- Título da seção contato -->
+        <form class="form" novalidate>
+          <!-- Formulário de contato -->
+          <div class="form-row">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" type="text" required aria-required="true" />
+          </div>
+          <div class="form-row">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" required aria-required="true" />
+          </div>
+          <div class="form-row">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" required aria-required="true"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Enviar</button>
+          <p class="form-feedback" role="alert" aria-live="assertive" id="form-feedback"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <!-- Rodapé do site -->
+    <div class="container">
+      <p>&copy; <span id="ano"></span> Casa da Feijoada. Projeto educacional — Web Design Híbrido.</p>
+      <!-- Copyright e informações do projeto -->
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <!-- Link para o arquivo JavaScript externo -->
+
+</body>
+</html>
+<!-- Fim do documento HTML -->
